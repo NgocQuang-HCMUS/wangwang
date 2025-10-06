@@ -3,9 +3,47 @@
 <html lang="en-US">
   <head>
     <meta charset="utf-8" />
-    <title>My page!</title>
+    <title>Do you love me?</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
-    <p>hello!</p>
+  <body class="love-ui">
+    <div class="container love-container" id="questionContainer">
+      <img
+        src="assets/bear-love.png"
+        alt="Do you love me?"
+        class="love-img"
+        id="bearImg"
+      />
+      <h1 class="love-question">Có iu mình hong :3 ?</h1>
+      <div class="love-buttons">
+        <button class="btn yes" id="yesBtn">Yes</button>
+        <button class="btn no" id="noBtn">No</button>
+      </div>
+      <div
+        id="heartLoader"
+        class="heart-loader"
+        style="display: none; margin: 32px auto"
+      >
+        <img
+          src="assets/heart-loader.gif"
+          alt="Loading..."
+          style="width: 64px; height: 64px"
+        />
+      </div>
+      <div id="resultContainer" style="display: none; text-align: center">
+        <video
+          id="gifResult"
+          src="assets/love-result.mp4"
+          width="200"
+          height="200"
+          loop
+          muted
+        ></video>
+        <div style="font-size: 1.5rem; color: #e75480; margin-top: 16px">
+          I love you too! 💖
+        </div>
+      </div>
+    </div>
+    <script src="js/movingButton.js"></script>
   </body>
 </html>

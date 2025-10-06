@@ -1,0 +1,37 @@
+h1 p → chọn tất cả <p> nằm bên trong <h1>.
+
+h1 ~ p → chọn tất cả <p> cùng cấp sau <h1>, không chỉ cái đầu tiên.
+
+h1 + p → chỉ chọn 1 phần tử ngay liền sau <h1>.
+
+article > p → chỉ chọn p cấp 1 bên trong article.
+=============
+|= → bắt đầu bằng hoặc chính xác bằng (dùng cho từ khóa)
+chọn phần tử có lang="en" hoặc bắt đầu bằng en-
+Ví dụ match: en, en-US, en-GB
+Không match: eng, fr-en
+
+^= → bắt đầu bằng
+a[href^="https"] {
+  color: green;
+}
+chọn link kết thúc bằng .pdf.
+Match: file.pdf, abc/file.pdf
+Không match: file.pdfx, filepdf
+
+*= → chứa chuỗi con
+chọn link có href chứa example ở bất kỳ đâu.
+Match: https://example.com, https://myexample.org
+Không match: https://test.com
+
+======================
+QUAN TRỌNG CHO :
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
